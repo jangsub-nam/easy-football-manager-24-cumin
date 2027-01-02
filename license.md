@@ -188,6 +188,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Football Manager 2024 · Updated 2027-01-01 · Shared under the MIT License*
+*Football Manager 2024 · Updated 2027-01-02 · Shared under the MIT License*
 
-<!-- rev 2027-01-01 -->
+<!-- rev 2027-01-02 -->
